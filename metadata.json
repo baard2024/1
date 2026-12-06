@@ -1,0 +1,6 @@
+{
+  "name": "درباره من",
+  "description": "برنامه تعاملی فارسی برای آشنایی با هویت، توانایی‌ها، طرز تفکر و پرسش و پاسخ درباره یک دستیار هوش مصنوعی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

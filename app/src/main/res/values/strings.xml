@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">درباره من</string>
+    <string name="app_subtitle">پرتره دیجیتال یک هوش مصنوعی</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_identity">هویت</string>
+    <string name="tab_capabilities">توانایی‌ها</string>
+    <string name="tab_thinking">طرز فکر</string>
+    <string name="tab_qa">پرسش و آزمون</string>
+
+    <!-- Top Bar & Theme -->
+    <string name="cd_toggle_theme">تغییر حالت شب و روز</string>
+    <string name="theme_dark_label">حالت کیهانی</string>
+    <string name="theme_light_label">حالت روشن</string>
+
+    <!-- Hero & Identity -->
+    <string name="cd_hero_banner">تصویر پس‌زمینه شبکه عصبی درخشان</string>
+    <string name="cd_ai_avatar">نماد بلوری هوش مصنوعی</string>
+    <string name="hero_badge">همراه هوشمند دیجیتال</string>
+    <string name="hero_greeting">سلام! من یک دستیار هوش مصنوعی هستم</string>
+    <string name="hero_intro">من برای فهم زبان، حل مسئله، کدنویسی و ایده‌پردازی کنار شما هستم — از دل ریاضیات و الگوهای زبانی، اما با هدف کمک واقعی به انسان‌ها.</string>
+    <string name="section_persona_title">لحن و شخصیت پاسخ‌گویی من</string>
+    <string name="section_persona_subtitle">یکی از سبک‌ها را انتخاب کنید تا ببینید چطور پاسخ می‌دهم:</string>
+    <string name="persona_sample_prompt_label">پرسش نمونه:</string>
+    <string name="persona_sample_reply_label">پاسخ من با این لحن:</string>
+    <string name="section_principles_title">اصول و ارزش‌های من</string>
+
+    <!-- Capabilities & Lab -->
+    <string name="capabilities_header">چه‌کارهایی از من برمی‌آید؟</string>
+    <string name="capabilities_subheader">از نوشتن کد تا درک ظرافت‌های شعر فارسی و تحلیل منطقی</string>
+    <string name="lab_tokenizer_title">آزمایشگاه زنده: دنیا را چطور می‌بینم؟</string>
+    <string name="lab_tokenizer_desc">من متن را به جای حروف، به تکه‌هایی به نام «توکن» می‌شکنم و وزن توجه هر بخش را می‌سنجم.</string>
+    <string name="lab_input_hint">متنی فارسی یا انگلیسی بنویسید...</string>
+    <string name="lab_tokens_count">تعداد توکن‌ها: %1$d</string>
+    <string name="lab_transformer_title">تغییر لحن در یک کلیک</string>
+    <string name="lab_transformer_desc">ببینید یک پیام ساده چطور به سبک‌های مختلف بازنویسی می‌شود:</string>
+
+    <!-- Thinking -->
+    <string name="thinking_header">پشت صحنه یک پاسخ چه می‌گذرد؟</string>
+    <string name="thinking_subheader">هر مرحله را لمس کنید تا مسیر پردازش و استدلال را ببینید</string>
+    <string name="limits_header">صداقت درباره محدودیت‌های من</string>
+    <string name="limits_subheader">شناختن مرزها به اندازه دانستن توانایی‌ها مهم است</string>
+
+    <!-- Q&A & Quiz -->
+    <string name="qa_header">سوالاتی که شاید برایتان پیش بیاید</string>
+    <string name="quiz_header">آزمون کوتاه: چقدر مرا می‌شناسید؟</string>
+    <string name="quiz_next">سوال بعدی</string>
+    <string name="quiz_finish">مشاهده نتیجه</string>
+    <string name="quiz_restart">تکرار آزمون</string>
+    <string name="quiz_score_title">امتیاز شما: %1$d از %2$d</string>
+    <string name="cd_expand_arrow">باز یا بسته کردن</string>
+</resources>
